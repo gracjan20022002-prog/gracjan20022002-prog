@@ -9,8 +9,8 @@ Codzienny potok danych w chmurze AWS. Kursy trzech spółek z GPW przechodzą pr
 
 [![Strona pokazowa GPW Pulse z wymyślonymi danymi](https://raw.githubusercontent.com/gracjan20022002-prog/GPW---pulse/main/grafiki/strona-start.png)](https://gracjan20022002-prog.github.io/GPW---pulse/)
 
-- Ponad 830 sesji na spółkę od sierpnia 2023, bez żadnej brakującej.
-- 226 cen porównanych z archiwum GPW, wszystkie zgodne co do grosza.
+- Ponad 840 sesji na spółkę od sierpnia 2023, bez żadnej brakującej.
+- 250 cen porównanych z archiwum GPW, wszystkie zgodne co do grosza.
 - Testy uruchamiane automatycznie po każdej zmianie w kodzie.
 
 **[Strona pokazowa](https://gracjan20022002-prog.github.io/GPW---pulse/)** (ceny i spółki wymyślone) · **[Kod i opis projektu](https://github.com/gracjan20022002-prog/GPW---pulse)**
